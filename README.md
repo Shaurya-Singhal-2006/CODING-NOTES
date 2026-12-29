@@ -33,14 +33,28 @@ Click a GIF for the full subject guide, or jump straight to a lesson.
 | [![Documents orbiting a green leaf](assets/readme/pymongo.gif)](PYMONGO/README.md) | **[🍃 PyMongo · 17 lessons](PYMONGO/README.md)**<br>Connect Python to MongoDB and work with nested documents. Select individual fields, update records, enforce unique email addresses and summarize student data by stream.<br>[Connect](PYMONGO/01_Connection.py) · [Insert and find](PYMONGO/02_insert_find.py) · [Nested documents](PYMONGO/10_nested_documents.py) · [Indexes](PYMONGO/14_index_uniqueField.py) · [Aggregation](PYMONGO/17_Aggregation_Data.py) |
 | [![React orbits spinning around a phone](assets/readme/react-native.gif)](REACT-NATIVE/README.md) | **[📱 React Native · 15 component lessons](REACT-NATIVE/README.md)**<br>Start with `View` and `Text`, then use shared styles and typed props to build reusable components. See how Expo Router connects screens and AsyncStorage keeps data between visits.<br>[Core notes](REACT-NATIVE/NOTES.md) · [Components](REACT-NATIVE/components/README.md) · [Navigation](REACT-NATIVE/src/app/README.md) · [Storage](REACT-NATIVE/src/storage/meal.ts) · [Reminders](REACT-NATIVE/src/utils/README.md) |
 
-## 🔖 Quick reference
+## 📚 Subject READMEs
 
-| What do I want to look up? | Go straight to the notes |
+<table align="center">
+  <tr>
+    <td align="center"><a href="C/README.md"><img src="assets/readme/c.gif" width="88" alt=""><br><strong>C</strong></a></td>
+    <td align="center"><a href="JAVA/README.md"><img src="assets/readme/java.gif" width="88" alt=""><br><strong>Java</strong></a></td>
+    <td align="center"><a href="PYTHON/README.md"><img src="assets/readme/python.gif" width="88" alt=""><br><strong>Python</strong></a></td>
+    <td align="center"><a href="PANDAS/README.md"><img src="assets/readme/pandas.gif" width="88" alt=""><br><strong>pandas</strong></a></td>
+    <td align="center"><a href="MY%20SQL/README.md"><img src="assets/readme/mysql.gif" width="88" alt=""><br><strong>MySQL</strong></a></td>
+    <td align="center"><a href="PYMONGO/README.md"><img src="assets/readme/pymongo.gif" width="88" alt=""><br><strong>PyMongo</strong></a></td>
+    <td align="center"><a href="REACT-NATIVE/README.md"><img src="assets/readme/react-native.gif" width="88" alt=""><br><strong>React Native</strong></a></td>
+  </tr>
+</table>
+
+## 📂 What’s in each folder?
+
+| Notes folder | Description |
 | --- | --- |
-| ⚙️ How does C manage memory? | [Pointer arithmetic](C/CHAPTER%207/3_POINTER_ARITHMETIC.c) · [`malloc`](C/CHAPTER%2011/2_MALLOC.c) · [`calloc`](C/CHAPTER%2011/3_CALLOC.c) · [`free`](C/CHAPTER%2011/4_FREE.c) · [`realloc`](C/CHAPTER%2011/5_REALLOC.c) |
-| ☕ How do Java classes share behavior? | [OOP guide](JAVA/OOPS/README.md) · [Polymorphism](JAVA/OOPS/C_polymorphism.java) · [Abstract classes](JAVA/OOPS/G_abstraction.java) · [Interfaces](JAVA/OOPS/H_interface.java) |
-| 🐍 Which Python methods work on my data? | [Collections and built-ins](PYTHON/PYTHON/README.md) · [Dictionaries](PYTHON/PYTHON/3%20DICTIONARY/README.md) · [Sets](PYTHON/PYTHON/4%20SET/README.md) · [Strings](PYTHON/PYTHON/5%20STRINGS/README.md) |
-| 🐼 How do I select and combine rows? | [`loc` and `iloc`](PANDAS/07_loc_iloc.py) · [Duplicates](PANDAS/12_duplicates.py) · [Merge, join and concatenate](PANDAS/16_merge_join_concat.py) |
-| 🐬 In what order do I write a SQL query? | [Clause order](MY%20SQL/15_clause_order.sql) · [`WHERE`](MY%20SQL/10_where.sql) · [`GROUP BY` and `HAVING`](MY%20SQL/14_group_by_and_having.sql) |
-| 🍃 How do I control what MongoDB returns? | [Comparison filters](PYMONGO/05_Compare.py) · [Projection](PYMONGO/06_projection.py) · [Sorting](PYMONGO/07_Sorting.py) · [Pagination](PYMONGO/16_Pagination.py) |
-| 📱 Where do I define styles and screen layouts? | [StyleSheet](REACT-NATIVE/components/4_stylesheet.tsx) · [Shared styles](REACT-NATIVE/components/7_global_styling.tsx) · [Tab layout](REACT-NATIVE/src/app/%28tabs%29/_layout.tsx) · [Expo configuration](REACT-NATIVE/PROJECT_GUIDE.md) |
+| [⚙️ C](C/) | Eleven numbered chapters pair commented C programs with exercises. The later chapters include text files for reading and writing data, plus examples of allocating and freeing memory. |
+| [☕ JAVA](JAVA/) | The basics folder covers syntax, loops, exceptions and methods. The OOP folder uses examples such as bank accounts to explain classes, packages and access modifiers. |
+| [🐍 PYTHON](PYTHON/) | Nine lectures cover expressions, collections, functions, files and classes. A separate [reference](PYTHON/PYTHON/README.md) groups methods and built-in functions by data type. |
+| [🐼 PANDAS](PANDAS/) | Twenty-four Python scripts use a [student dataset](PANDAS/student.csv) to demonstrate cleaning, grouping and combining data. Excel workbooks show the resulting reports. |
+| [🐬 MY SQL](MY%20SQL/) | Twenty-four SQL lessons cover table design, queries and relationships. The college setup script creates the student records used in the filtering and grouping examples. |
+| [🍃 PYMONGO](PYMONGO/) | Seventeen Python lessons share a [database connection](PYMONGO/db.py). They cover creating and updating MongoDB documents, querying nested fields, indexing and aggregation. |
+| [📱 REACT-NATIVE](REACT-NATIVE/) | The [components folder](REACT-NATIVE/components/README.md) contains 15 TypeScript lessons. The [source guide](REACT-NATIVE/src/README.md) connects the components to Expo screens, local storage and notifications. |
