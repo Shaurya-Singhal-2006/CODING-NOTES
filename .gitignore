@@ -1,0 +1,6 @@
+# Local configuration and compiled files
+.env
+.env.local
+__pycache__/
+*.pyc
+*.class
